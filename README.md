@@ -3,7 +3,7 @@
 个人算法刷题记录 
 声明：题目排序为不同难度按照难度排序，相同难度下按序号大小排序
 
-## 进度：189道
+## 进度：191道
 
 🔥 **Hot 100**：89道 — [→ topics/hot100.md](./topics/hot100.md)
 
@@ -27,7 +27,7 @@
 |:----|:----:|:----|
 | 滑动窗口 | 21 | [→ topics/sliding-window.md](./topics/sliding-window.md) |
 | 双指针 | 16 | [→ topics/two-pointers.md](./topics/two-pointers.md) |
-| 二分查找 | 9 | [→ topics/binary-search.md](./topics/binary-search.md) |
+| 二分查找 | 11 | [→ topics/binary-search.md](./topics/binary-search.md) |
 | 模拟 | 3 | [→ topics/imitate.md](./topics/imitate.md) |
 | 动态规划 | 0 | [→ topics/dynamic-programming.md](./topics/dynamic-programming.md) |
 | 回溯 | 13 | [→ topics/backtracking.md](./topics/backtracking.md) |
