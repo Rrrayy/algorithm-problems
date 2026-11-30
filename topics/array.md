@@ -4,13 +4,10 @@
 |:--|:-----|:-----|:-----|:----:|
 | k58 | [区间和](https://kamacoder.com/problempage.php?pid=1070) | [我的题解](../solutions/problem-k58/) | 数组 | 简单 |
 | 001 | [两数之和](https://leetcode.cn/problems/two-sum/description/) | [我的题解](../solutions/problem-001/) | 数组,哈希 | 简单 |
-| 026 | [删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/description/)|[我的题解](../solutions/problem-26/)|数组,双指针|简单|
-| 027 | [移除元素](https://leetcode.cn/problems/remove-element/description/)|[我的题解](../solutions/problem-27/)|数组,双指针|简单|
-| 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | [我的题解](../solutions/problem-242/) | 数组,哈希 | 简单 |
-| 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | [我的题解](../solutions/problem-704/) | 数组,二分 | 简单 |
-| 977 | [有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/description/)|[我的题解](../solutions/problem-977/)|数组,双指针|简单|
 | 015 | [三数之和](https://leetcode.cn/problems/3sum/description/)| [我的题解](../solutions/problem-15)| 数组,双指针| 中等 |
 | 018 | [四数之和](https://leetcode.cn/problems/4sum/)| [我的题解](../solutions/problem-18)| 数组,双指针| 中等 |
+| 026 | [删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/description/)|[我的题解](../solutions/problem-26/)|数组,双指针|简单|
+| 027 | [移除元素](https://leetcode.cn/problems/remove-element/description/)|[我的题解](../solutions/problem-27/)|数组,双指针|简单|
 | 039 | [组合总和](https://leetcode.cn/problems/combination-sum/)| [我的题解](../solutions/problem-39)| 数组,回溯| 中等 |
 | 040 | [组合总和II](https://leetcode.cn/problems/combination-sum-ii/description/)| [我的题解](../solutions/problem-40)| 数组,回溯| 中等 |
 | 046 | [全排列](https://leetcode.cn/problems/permutations/submissions/)| [我的题解](../solutions/problem-46)| 数组,回溯| 中等 |
@@ -20,4 +17,8 @@
 | 078 | [子集](https://leetcode.cn/problems/subsets/)| [我的题解](../solutions/problem-78)| 数组,回溯| 中等 |
 | 090 | [子集II](https://leetcode.cn/problems/subsets-ii/description/)| [我的题解](../solutions/problem-90)| 数组,回溯| 中等 |
 | 209 | [长度最小的子数组](https://leetcode.cn/problems/minimum-size-subarray-sum/) | [我的题解](../solutions/problem-209/) | 数组,滑动窗口 | 中等 |
+| 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | [我的题解](../solutions/problem-242/) | 数组,哈希 | 简单 |
 | 491 | [非递减子序列](https://leetcode.cn/problems/non-decreasing-subsequences/description/)| [我的题解](../solutions/problem-491)| 数组,回溯| 中等 |
+| 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | [我的题解](../solutions/problem-704/) | 数组,二分 | 简单 |
+| 977 | [有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/description/)|[我的题解](../solutions/problem-977/)|数组,双指针|简单|
+| 1512 | [好数对的数目](https://leetcode.cn/problems/number-of-good-pairs/) | [我的题解](../solutions/problem-1512/) | 数组,哈希 | 简单 |
