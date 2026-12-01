@@ -3,7 +3,7 @@
 个人算法刷题记录 
 声明：题目排序为不同难度按照难度排序，相同难度下按序号大小排序
 
-## 进度：196道
+## 进度：200道
 
 🔥 **Hot 100**：89道 — [→ topics/hot100.md](./topics/hot100.md)
 
@@ -13,10 +13,10 @@
 
 | 分类 | 已解 | 链接 |
 |:----|:----:|:----|
-| 数组 | 20| [→ topics/array.md](./topics/array.md) |
+| 数组 | 24| [→ topics/array.md](./topics/array.md) |
 | 链表 | 10 | [→ topics/linked-list.md](./topics/linked-list.md) |
 | 字符串 | 9 | [→ topics/string.md](./topics/string.md) |
-| 哈希表 | 12 | [→ topics/hash-table.md](./topics/hash-table.md) |
+| 哈希表 | 16 | [→ topics/hash-table.md](./topics/hash-table.md) |
 | 栈与队列 | 17 | [→ topics/stack-queue.md](./topics/stack-queue.md) |
 | 树 | 19 | [→ topics/tree.md](./topics/tree.md) |
 | 图 | 0 | [→ topics/graph.md](./topics/graph.md) |
