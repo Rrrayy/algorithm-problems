@@ -18,4 +18,4 @@
 | 2342 | [数位和相等数对的最大和](https://leetcode.cn/problems/max-sum-of-a-pair-with-equal-sum-of-digits/) | [我的题解](../solutions/problem-2342/) | 哈希 | 中等 |
 | 2815 | [数组中的最大数对和](https://leetcode.cn/problems/max-pair-sum-in-an-array/) | [我的题解](../solutions/problem-2815/) | 数组,哈希 | 简单 |
 | 3120|[统计特殊字母的数量](https://leetcode.cn/problems/count-the-number-of-special-characters-i/)|[我的解答](../solutions/problem-3120/)|哈希表|简单|
-
+| 3583 | [统计特殊三元组](https://leetcode.cn/problems/count-special-triplets/) | [我的题解](../solutions/problem-3583/) | 数组,哈希 | 中等 |

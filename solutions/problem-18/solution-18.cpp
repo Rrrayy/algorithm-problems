@@ -32,3 +32,33 @@ public:
         return res;
     }
 };
+
+
+/*
+class Solution {
+public:
+    int fourSumCount(vector<int>& nums1, vector<int>& nums2, vector<int>& nums3, vector<int>& nums4) {
+        vector<int> temp1;
+        vector<int> temp2;
+        for(int i=0;i<nums1.size();++i){
+            for(int j=0;j<nums2.size();++j)
+                temp1.push_back(nums1[i]+nums2[j]);
+        } 
+        for(int i=0;i<nums3.size();++i){
+            for(int j=0;j<nums4.size();++j)
+                temp2.push_back(nums3[i]+nums4[j]);
+        } 
+        unordered_map<int,int>mp;
+        for(int i=0;i<temp1.size();++i)
+            mp[temp1[i]]++;
+        
+        int res=0;
+        for(int i=0;i<temp2.size();++i){
+            auto it =mp.find(0-temp2[i]);
+            if(it!=mp.end())
+                res+=it->second;
+        }
+        return res;
+    }
+};
+*/

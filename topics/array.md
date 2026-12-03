@@ -22,7 +22,11 @@
 | 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | [我的题解](../solutions/problem-704/) | 数组,二分 | 简单 |
 | 977 | [有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/description/)|[我的题解](../solutions/problem-977/)|数组,双指针|简单|
 | 1010 | [总持续时间可被 60 整除的歌曲](https://leetcode.cn/problems/pairs-of-songs-with-total-durations-divisible-by-60/) | [我的题解](../solutions/problem-1010/) | 数组,哈希 | 中等 |
+| 1014 | [最佳观光组合](https://leetcode.cn/problems/best-sightseeing-pair/) | [我的题解](../solutions/problem-1014/) | 数组,动态规划 | 中等 |
 | 1512 | [好数对的数目](https://leetcode.cn/problems/number-of-good-pairs/) | [我的题解](../solutions/problem-1512/) | 数组,哈希 | 简单 |
 | 1679 | [K 和数对的最大数目](https://leetcode.cn/problems/max-number-of-k-sum-pairs/) | [我的题解](../solutions/problem-1679/) | 数组,哈希 | 中等 |
+| 1930 | [长度为 3 的不同回文子序列](https://leetcode.cn/problems/unique-length-3-palindromic-subsequences/)| [我的题解](../solutions/problem-1930)| 数组,双指针| 中等 |
 | 2260 | [必须拿起的最小连续卡牌数](https://leetcode.cn/problems/minimum-consecutive-cards-to-pick-up/) | [我的题解](../solutions/problem-2260/) | 数组,哈希 | 中等 |
 | 2815 | [数组中的最大数对和](https://leetcode.cn/problems/max-pair-sum-in-an-array/) | [我的题解](../solutions/problem-2815/) | 数组,哈希 | 简单 |
+| 2874 | [有序三元组中的最大值 II](https://leetcode.cn/problems/maximum-value-of-an-ordered-triplet-ii/) | [我的题解](../solutions/problem-2874/) | 数组,贪心 | 中等 |
+| 3583 | [统计特殊三元组](https://leetcode.cn/problems/count-special-triplets/) | [我的题解](../solutions/problem-3583/) | 数组,哈希 | 中等 |
