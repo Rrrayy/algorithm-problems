@@ -18,6 +18,7 @@
 | 090 | [子集II](https://leetcode.cn/problems/subsets-ii/description/)| [我的题解](../solutions/problem-90)| 数组,回溯| 中等 |
 | 209 | [长度最小的子数组](https://leetcode.cn/problems/minimum-size-subarray-sum/) | [我的题解](../solutions/problem-209/) | 数组,滑动窗口 | 中等 |
 | 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | [我的题解](../solutions/problem-242/) | 数组,哈希 | 简单 |
+| 303 | [区域和检索 - 数组不可变](https://leetcode.cn/problems/range-sum-query-immutable/) | [我的题解](../solutions/problem-303/) | 数组,设计 | 简单 |
 | 491 | [非递减子序列](https://leetcode.cn/problems/non-decreasing-subsequences/description/)| [我的题解](../solutions/problem-491)| 数组,回溯| 中等 |
 | 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | [我的题解](../solutions/problem-704/) | 数组,二分 | 简单 |
 | 977 | [有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/description/)|[我的题解](../solutions/problem-977/)|数组,双指针|简单|
@@ -27,6 +28,8 @@
 | 1679 | [K 和数对的最大数目](https://leetcode.cn/problems/max-number-of-k-sum-pairs/) | [我的题解](../solutions/problem-1679/) | 数组,哈希 | 中等 |
 | 1930 | [长度为 3 的不同回文子序列](https://leetcode.cn/problems/unique-length-3-palindromic-subsequences/)| [我的题解](../solutions/problem-1930)| 数组,双指针| 中等 |
 | 2260 | [必须拿起的最小连续卡牌数](https://leetcode.cn/problems/minimum-consecutive-cards-to-pick-up/) | [我的题解](../solutions/problem-2260/) | 数组,哈希 | 中等 |
+| 2559 | [统计范围内的元音字符串数](https://leetcode.cn/problems/count-vowel-strings-in-ranges/)| [我的题解](../solutions/problem-2559)| 数组,字符串| 中等 |
 | 2815 | [数组中的最大数对和](https://leetcode.cn/problems/max-pair-sum-in-an-array/) | [我的题解](../solutions/problem-2815/) | 数组,哈希 | 简单 |
 | 2874 | [有序三元组中的最大值 II](https://leetcode.cn/problems/maximum-value-of-an-ordered-triplet-ii/) | [我的题解](../solutions/problem-2874/) | 数组,贪心 | 中等 |
+| 3427 | [变长子数组求和](https://leetcode.cn/problems/sum-of-variable-length-subarrays/) | [我的题解](../solutions/problem-3427/) | 数组,前缀和 | 简单 |
 | 3583 | [统计特殊三元组](https://leetcode.cn/problems/count-special-triplets/) | [我的题解](../solutions/problem-3583/) | 数组,哈希 | 中等 |
