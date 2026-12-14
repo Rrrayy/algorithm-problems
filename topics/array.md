@@ -8,6 +8,7 @@
 | 018 | [四数之和](https://leetcode.cn/problems/4sum/)| [我的题解](../solutions/problem-18)| 数组,双指针| 中等 |
 | 026 | [删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/description/)|[我的题解](../solutions/problem-26/)|数组,双指针|简单|
 | 027 | [移除元素](https://leetcode.cn/problems/remove-element/description/)|[我的题解](../solutions/problem-27/)|数组,双指针|简单|
+| 031 | [下一个排列](https://leetcode.cn/problems/next-permutation/description/)|[我的题解](../solutions/problem-31/)|数组,双指针|中等|
 | 039 | [组合总和](https://leetcode.cn/problems/combination-sum/)| [我的题解](../solutions/problem-39)| 数组,回溯| 中等 |
 | 040 | [组合总和II](https://leetcode.cn/problems/combination-sum-ii/description/)| [我的题解](../solutions/problem-40)| 数组,回溯| 中等 |
 | 046 | [全排列](https://leetcode.cn/problems/permutations/submissions/)| [我的题解](../solutions/problem-46)| 数组,回溯| 中等 |
@@ -20,6 +21,8 @@
 | 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | [我的题解](../solutions/problem-242/) | 数组,哈希 | 简单 |
 | 303 | [区域和检索 - 数组不可变](https://leetcode.cn/problems/range-sum-query-immutable/) | [我的题解](../solutions/problem-303/) | 数组,设计 | 简单 |
 | 491 | [非递减子序列](https://leetcode.cn/problems/non-decreasing-subsequences/description/)| [我的题解](../solutions/problem-491)| 数组,回溯| 中等 |
+| 525 | [连续数组](https://leetcode.cn/problems/contiguous-array/) | [我的题解](../solutions/problem-525/) | 数组,前缀和 | 中等 |
+| 556 | [下一个更大元素 III](https://leetcode.cn/problems/next-greater-element-iii/) | [我的题解](../solutions/problem-556/) | 数组,双指针 | 中等 |
 | 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | [我的题解](../solutions/problem-704/) | 数组,二分 | 简单 |
 | 974 | [和可被 K 整除的子数组](https://leetcode.cn/problems/subarray-sums-divisible-by-k/) | [我的题解](../solutions/problem-974/) | 数组,前缀和 | 中等 |
 | 977 | [有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/description/)|[我的题解](../solutions/problem-977/)|数组,双指针|简单|
