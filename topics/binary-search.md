@@ -2,8 +2,12 @@
 
 | # | 题目 | 题解 | 标签 | 难度 |
 |:--|:-----|:-----|:-----|:----:|
+| 33 | 搜索旋转排序数组 | [Hot100](../hot100/search-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |
 | 34 | 在排序数组中查找元素的第一个和最后一个位置 | [题解](../solutions/problem-34/) / [Hot100](../hot100/find-first-and-last-position-of-element-in-sorted-array.cpp) | 二分查找,数组 | 中等 |
 | 35 | 搜索插入位置 | [题解](../solutions/problem-35/) / [Hot100](../hot100/search-insert-position.cpp) | 二分查找,数组 | 简单 |
+| 74 | 搜索二维矩阵 | [Hot100](../hot100/search-a-2d-matrix.cpp) | 二分查找,数组 | — |
+| 108 | 将有序数组转换为二叉搜索树 | [Hot100](../hot100/convert-sorted-array-to-binary-search-tree.cpp) | 二分查找,二叉树,递归 | — |
+| 153 | 寻找旋转排序数组中的最小值 | [Hot100](../hot100/find-minimum-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |
 | 658 |  找到 K 个最接近的元素 | [题解](../solutions/problem-658/) | 二分查找,数组 | 中等 |
 | 704 | 二分查找 | [题解](../solutions/problem-704/) | 二分查找,数组 | 简单 |
 | 744 | 寻找比目标字母大的最小字母 | [题解](../solutions/problem-744/) | 二分查找,数组 | 简单 |
@@ -18,7 +22,3 @@
 | 2476 | 二叉搜索树最近节点查询 | [题解](../solutions/problem-2476/) | DFS,二分查找,二叉树 | 中等 |
 | 2529 | 正整数和负整数的最大计数 | [题解](../solutions/problem-2529/) | 二分查找,数组 | 简单 |
 | 2594 | 修车的最少时间 | [题解](../solutions/problem-2594/) | 二分查找,数组 | 中等 |
-| convert-sorted-array-to-binary-search-tree | 将有序数组转换为二叉搜索树 | [Hot100](../hot100/convert-sorted-array-to-binary-search-tree.cpp) | 二分查找,二叉树,递归 | — |
-| find-minimum-in-rotated-sorted-array | 寻找旋转排序数组中的最小值 | [Hot100](../hot100/find-minimum-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |
-| search-a-2d-matrix | 搜索二维矩阵 | [Hot100](../hot100/search-a-2d-matrix.cpp) | 二分查找,数组 | — |
-| search-in-rotated-sorted-array | 搜索旋转排序数组 | [Hot100](../hot100/search-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |

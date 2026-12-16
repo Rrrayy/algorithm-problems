@@ -2,4 +2,4 @@
 
 | # | 题目 | 题解 | 标签 | 难度 |
 |:--|:-----|:-----|:-----|:----:|
-| course-schedule | 课程表 | [Hot100](../hot100/course-schedule.cpp) | 图,拓扑排序,队列 | — |
+| 207 | 课程表 | [Hot100](../hot100/course-schedule.cpp) | 图,拓扑排序,队列 | — |

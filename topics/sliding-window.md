@@ -3,7 +3,9 @@
 | # | 题目 | 题解 | 标签 | 难度 |
 |:--|:-----|:-----|:-----|:----:|
 | 3 | 无重复的最长子串 | [题解](../solutions/problem-3/) / [Hot100](../hot100/longest-substring-without-repeating-characters.cpp) | 哈希表,字符串,数组,滑动窗口 | 中等 |
+| 76 | 最小覆盖子串 | [Hot100](../hot100/minimum-window-substring.cpp) | 哈希表,字符串,滑动窗口 | — |
 | 209 | 长度最小的子数组 | [题解](../solutions/problem-209/) | 数组,滑动窗口 | 中等 |
+| 438 | 找到字符串中所有字母异位词 | [Hot100](../hot100/find-all-anagrams-in-a-string.cpp) | 字符串,滑动窗口 | — |
 | 567 | 字符串的排列 | [题解](../solutions/problem-567/) | 哈希表,字符串,滑动窗口 | 中等 |
 | 643 | 子数组最大平均数 I | [题解](../solutions/problem-643/) | 数组,滑动窗口 | 简单 |
 | 904 | 水果成篮 | [题解](../solutions/problem-904/) | 哈希表,滑动窗口 | 中等 |
@@ -25,5 +27,3 @@
 | 2958 | 最多 K 个重复元素的最长子数组 | [题解](../solutions/problem-2958/) | 哈希表,滑动窗口 | 中等 |
 | 3090 | 每个字符最多出现两次的最长子字符串 | [题解](../solutions/problem-3090/) | 字符串,滑动窗口 | 简单 |
 | 3795 | 不同元素和至少为 K 的最短子数组长度 | [题解](../solutions/problem-3795/) | 哈希表,滑动窗口 | 中等 |
-| find-all-anagrams-in-a-string | 找到字符串中所有字母异位词 | [Hot100](../hot100/find-all-anagrams-in-a-string.cpp) | 字符串,滑动窗口 | — |
-| minimum-window-substring | 最小覆盖子串 | [Hot100](../hot100/minimum-window-substring.cpp) | 哈希表,字符串,滑动窗口 | — |
