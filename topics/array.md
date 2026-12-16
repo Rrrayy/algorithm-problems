@@ -1,40 +1,93 @@
-# Array
+# 数组
 
 | # | 题目 | 题解 | 标签 | 难度 |
 |:--|:-----|:-----|:-----|:----:|
-| k58 | [区间和](https://kamacoder.com/problempage.php?pid=1070) | [我的题解](../solutions/problem-k58/) | 数组 | 简单 |
-| 001 | [两数之和](https://leetcode.cn/problems/two-sum/description/) | [我的题解](../solutions/problem-001/) | 数组,哈希 | 简单 |
-| 015 | [三数之和](https://leetcode.cn/problems/3sum/description/)| [我的题解](../solutions/problem-15)| 数组,双指针| 中等 |
-| 018 | [四数之和](https://leetcode.cn/problems/4sum/)| [我的题解](../solutions/problem-18)| 数组,双指针| 中等 |
-| 026 | [删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/description/)|[我的题解](../solutions/problem-26/)|数组,双指针|简单|
-| 027 | [移除元素](https://leetcode.cn/problems/remove-element/description/)|[我的题解](../solutions/problem-27/)|数组,双指针|简单|
-| 031 | [下一个排列](https://leetcode.cn/problems/next-permutation/description/)|[我的题解](../solutions/problem-31/)|数组,双指针|中等|
-| 039 | [组合总和](https://leetcode.cn/problems/combination-sum/)| [我的题解](../solutions/problem-39)| 数组,回溯| 中等 |
-| 040 | [组合总和II](https://leetcode.cn/problems/combination-sum-ii/description/)| [我的题解](../solutions/problem-40)| 数组,回溯| 中等 |
-| 046 | [全排列](https://leetcode.cn/problems/permutations/submissions/)| [我的题解](../solutions/problem-46)| 数组,回溯| 中等 |
-| 047 | [全排列II](https://leetcode.cn/problems/permutations-ii/description/)| [我的题解](../solutions/problem-47)| 数组,回溯| 中等 |
-| 049 | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/description/?envType=study-plan-v2&envId=top-100-liked) | [我的题解](../solutions/problem-049/) | 数组,哈希,字符串 | 中等 |
-| 059 | [螺旋矩阵II](https://leetcode.cn/problems/spiral-matrix-ii/)| [我的题解](../solutions/problem-59)| 数组,模拟| 中等 |
-| 078 | [子集](https://leetcode.cn/problems/subsets/)| [我的题解](../solutions/problem-78)| 数组,回溯| 中等 |
-| 090 | [子集II](https://leetcode.cn/problems/subsets-ii/description/)| [我的题解](../solutions/problem-90)| 数组,回溯| 中等 |
-| 209 | [长度最小的子数组](https://leetcode.cn/problems/minimum-size-subarray-sum/) | [我的题解](../solutions/problem-209/) | 数组,滑动窗口 | 中等 |
-| 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | [我的题解](../solutions/problem-242/) | 数组,哈希 | 简单 |
-| 303 | [区域和检索 - 数组不可变](https://leetcode.cn/problems/range-sum-query-immutable/) | [我的题解](../solutions/problem-303/) | 数组,设计 | 简单 |
-| 491 | [非递减子序列](https://leetcode.cn/problems/non-decreasing-subsequences/description/)| [我的题解](../solutions/problem-491)| 数组,回溯| 中等 |
-| 525 | [连续数组](https://leetcode.cn/problems/contiguous-array/) | [我的题解](../solutions/problem-525/) | 数组,前缀和 | 中等 |
-| 556 | [下一个更大元素 III](https://leetcode.cn/problems/next-greater-element-iii/) | [我的题解](../solutions/problem-556/) | 数组,双指针 | 中等 |
-| 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | [我的题解](../solutions/problem-704/) | 数组,二分 | 简单 |
-| 974 | [和可被 K 整除的子数组](https://leetcode.cn/problems/subarray-sums-divisible-by-k/) | [我的题解](../solutions/problem-974/) | 数组,前缀和 | 中等 |
-| 977 | [有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/description/)|[我的题解](../solutions/problem-977/)|数组,双指针|简单|
-| 1010 | [总持续时间可被 60 整除的歌曲](https://leetcode.cn/problems/pairs-of-songs-with-total-durations-divisible-by-60/) | [我的题解](../solutions/problem-1010/) | 数组,哈希 | 中等 |
-| 1014 | [最佳观光组合](https://leetcode.cn/problems/best-sightseeing-pair/) | [我的题解](../solutions/problem-1014/) | 数组,动态规划 | 中等 |
-| 1512 | [好数对的数目](https://leetcode.cn/problems/number-of-good-pairs/) | [我的题解](../solutions/problem-1512/) | 数组,哈希 | 简单 |
-| 1524 | [和为奇数的子数组数目](https://leetcode.cn/problems/number-of-sub-arrays-with-odd-sum/) | [我的题解](../solutions/problem-1524/) | 数组,前缀和 | 中等 |
-| 1679 | [K 和数对的最大数目](https://leetcode.cn/problems/max-number-of-k-sum-pairs/) | [我的题解](../solutions/problem-1679/) | 数组,哈希 | 中等 |
-| 1930 | [长度为 3 的不同回文子序列](https://leetcode.cn/problems/unique-length-3-palindromic-subsequences/)| [我的题解](../solutions/problem-1930)| 数组,双指针| 中等 |
-| 2260 | [必须拿起的最小连续卡牌数](https://leetcode.cn/problems/minimum-consecutive-cards-to-pick-up/) | [我的题解](../solutions/problem-2260/) | 数组,哈希 | 中等 |
-| 2559 | [统计范围内的元音字符串数](https://leetcode.cn/problems/count-vowel-strings-in-ranges/)| [我的题解](../solutions/problem-2559)| 数组,字符串| 中等 |
-| 2815 | [数组中的最大数对和](https://leetcode.cn/problems/max-pair-sum-in-an-array/) | [我的题解](../solutions/problem-2815/) | 数组,哈希 | 简单 |
-| 2874 | [有序三元组中的最大值 II](https://leetcode.cn/problems/maximum-value-of-an-ordered-triplet-ii/) | [我的题解](../solutions/problem-2874/) | 数组,贪心 | 中等 |
-| 3427 | [变长子数组求和](https://leetcode.cn/problems/sum-of-variable-length-subarrays/) | [我的题解](../solutions/problem-3427/) | 数组,前缀和 | 简单 |
-| 3583 | [统计特殊三元组](https://leetcode.cn/problems/count-special-triplets/) | [我的题解](../solutions/problem-3583/) | 数组,哈希 | 中等 |
+| 1 | 两数之和 | [题解](../solutions/problem-1/) / [Hot100](../hot100/two-sum.cpp) | 哈希表,数组 | 简单 |
+| 3 | 无重复的最长子串 | [题解](../solutions/problem-3/) / [Hot100](../hot100/longest-substring-without-repeating-characters.cpp) | 哈希表,字符串,数组,滑动窗口 | 中等 |
+| 15 | 三数之和 | [题解](../solutions/problem-15) / [Hot100](../hot100/3sum.cpp) | 双指针,排序,数组 | 中等 |
+| 18 | 四数之和 | [题解](../solutions/problem-18) | 双指针,排序,数组 | 中等 |
+| 26 | 删除有序数组中的重复项 | [题解](../solutions/problem-26/) | 双指针,数组 | 简单 |
+| 27 | 移除元素 | [题解](../solutions/problem-27/) | 双指针,数组 | 简单 |
+| 31 | 下一个排列 | [题解](../solutions/problem-31/) | 数组,模拟 | 中等 |
+| 34 | 在排序数组中查找元素的第一个和最后一个位置 | [题解](../solutions/problem-34/) / [Hot100](../hot100/find-first-and-last-position-of-element-in-sorted-array.cpp) | 二分查找,数组 | 中等 |
+| 35 | 搜索插入位置 | [题解](../solutions/problem-35/) / [Hot100](../hot100/search-insert-position.cpp) | 二分查找,数组 | 简单 |
+| 39 | 组合总和 | [题解](../solutions/problem-39) / [Hot100](../hot100/combination-sum.cpp) | 回溯,数组 | 中等 |
+| 40 | 组合总和II | [题解](../solutions/problem-40) | 回溯,排序,数组 | 中等 |
+| 46 | 全排列 | [题解](../solutions/problem-46) / [Hot100](../hot100/permutations.cpp) | 回溯,数组 | 中等 |
+| 47 | 全排列II | [题解](../solutions/problem-47) | 回溯,排序,数组 | 中等 |
+| 59 | 螺旋矩阵II | [题解](../solutions/problem-59) / [Hot100](../hot100/spiral-matrix.cpp) | 数组,模拟 | 中等 |
+| 78 | 子集 | [题解](../solutions/problem-78) / [Hot100](../hot100/subsets.cpp) | 回溯,数组 | 中等 |
+| 90 | 子集II | [题解](../solutions/problem-90) | 回溯,排序,数组 | 中等 |
+| 121 | 买卖股票的最佳时机 | [题解](../solutions/problem-121/) / [Hot100](../hot100/best-time-to-buy-and-sell-stock.cpp) | 动态规划,数组,贪心 | 简单 |
+| 209 | 长度最小的子数组 | [题解](../solutions/problem-209/) | 数组,滑动窗口 | 中等 |
+| 242 | 有效的字母异位词 | [题解](../solutions/problem-242/) | 哈希表,字符串,数组 | 简单 |
+| 491 | 非递减子序列 | [题解](../solutions/problem-491) | 哈希表,回溯,数组 | 中等 |
+| 643 | 子数组最大平均数 I | [题解](../solutions/problem-643/) | 数组,滑动窗口 | 简单 |
+| 658 |  找到 K 个最接近的元素 | [题解](../solutions/problem-658/) | 二分查找,数组 | 中等 |
+| 695 | 岛屿的最大面积 | [题解](../solutions/problem-695/) | DFS,图,数组 | 中等 |
+| 704 | 二分查找 | [题解](../solutions/problem-704/) | 二分查找,数组 | 简单 |
+| 744 | 寻找比目标字母大的最小字母 | [题解](../solutions/problem-744/) | 二分查找,数组 | 简单 |
+| 875 | 爱吃香蕉的珂珂 | [题解](../solutions/problem-875/) | 二分查找,数组 | 中等 |
+| 977 | 有序数组的平方 | [题解](../solutions/problem-977/) | 双指针,数组 | 简单 |
+| 1004 | 最大连续1的个数 III | [题解](../solutions/problem-1004/) | 数组,滑动窗口 | 中等 |
+| 1010 | 总持续时间可被 60 整除的歌曲 | [题解](../solutions/problem-1010/) | 哈希表,数组 | 中等 |
+| 1011 | 在 D 天内送达包裹的能力 | [题解](../solutions/problem-1011/) | 二分查找,数组 | 中等 |
+| 1014 | 最佳观光组合 | [题解](../solutions/problem-1014/) | 前缀和,数组,贪心 | 中等 |
+| 1052 | 爱生气的书店老板 | [题解](../solutions/problem-1052/) | 数组,滑动窗口 | 中等 |
+| 1128 | 等价多米诺骨牌对的数量 | [题解](../solutions/problem-1128/) | 哈希表,排序,数组 | 简单 |
+| 1283 | 使结果不超过阈值的最小除数 | [题解](../solutions/problem-1283/) | 二分查找,数组 | 中等 |
+| 1343 | 大小为 K 且平均值大于等于阈值的子数组数目 | [题解](../solutions/problem-1343/) | 数组,滑动窗口 | 中等 |
+| 1423 | 可获得的最大点数 | [题解](../solutions/problem-1423/) | 数组,滑动窗口 | 中等 |
+| 1482 | 制作 m 束花所需的最少天数 | [题解](../solutions/problem-1482/) | 二分查找,数组 | 中等 |
+| 1493 | 删掉一个元素以后全为 1 的最长子数组 | [题解](../solutions/problem-1493/) | 数组,滑动窗口 | 中等 |
+| 1512 | 好数对的数目 | [题解](../solutions/problem-1512/) | 哈希表,数组 | 简单 |
+| 1524 | 和为奇数的子数组数目 | [题解](../solutions/problem-1524/) | 前缀和,数组 | 中等 |
+| 1658 | 将 x 减到 0 的最小操作数 | [题解](../solutions/problem-1658/) | 数组,滑动窗口 | 中等 |
+| 1679 | K 和数对的最大数目 | [题解](../solutions/problem-1679/) | 哈希表,数组 | 中等 |
+| 1870 | 准时到达的列车最小时速 | [题解](../solutions/problem-1870/) | 二分查找,数组 | 中等 |
+| 2016 | 增量元素之间的最大差值 | [题解](../solutions/problem-2016/) | 数组,贪心 | 简单 |
+| 2090 | 半径为 k 的子数组平均值 | [题解](../solutions/problem-2090/) | 数组,滑动窗口 | 中等 |
+| 2134 | 最少交换次数来组合所有的 1 II | [题解](../solutions/problem-2134/) | 数组,滑动窗口 | 中等 |
+| 2187 | 完成旅途的最少时间 | [题解](../solutions/problem-2187/) | 二分查找,数组 | 中等 |
+| 2226 | 每个小孩最多能分到多少糖果 | [题解](../solutions/problem-2226/) | 二分查找,数组 | 中等 |
+| 2260 | 必须拿起的最小连续卡牌数 | [题解](../solutions/problem-2260/) | 哈希表,数组 | 中等 |
+| 2300 | 咒语和药水的成功对数 | [题解](../solutions/problem-2300/) | 二分查找,排序,数组 | 中等 |
+| 2342 | 数位和相等数对的最大和 | [题解](../solutions/problem-2342/) | 哈希表,数组 | 中等 |
+| 2529 | 正整数和负整数的最大计数 | [题解](../solutions/problem-2529/) | 二分查找,数组 | 简单 |
+| 2559 | 统计范围内的元音字符串数 | [题解](../solutions/problem-2559) | 前缀和,字符串,数组 | 中等 |
+| 2594 | 修车的最少时间 | [题解](../solutions/problem-2594/) | 二分查找,数组 | 中等 |
+| 2815 | 数组中的最大数对和 | [题解](../solutions/problem-2815/) | 哈希表,数组 | 简单 |
+| 2874 | 有序三元组中的最大值 II | [题解](../solutions/problem-2874/) | 前缀和,数组 | 中等 |
+| 3427 | 变长子数组求和 | [题解](../solutions/problem-3427/) | 前缀和,数组 | 简单 |
+| 3583 | 统计特殊三元组 | [题解](../solutions/problem-3583/) | 哈希表,数组 | 中等 |
+| container-with-most-water | 盛最多水的容器 | [Hot100](../hot100/container-with-most-water.cpp) | 双指针,数组 | — |
+| daily-temperatures | 每日温度 | [Hot100](../hot100/daily-temperatures.cpp) | 单调栈,数组,栈 | — |
+| find-minimum-in-rotated-sorted-array | 寻找旋转排序数组中的最小值 | [Hot100](../hot100/find-minimum-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |
+| first-missing-positive | 缺失的第一个正数 | [Hot100](../hot100/first-missing-positive.cpp) | 哈希表,数组 | — |
+| house-robber | 打家劫舍 | [Hot100](../hot100/house-robber.cpp) | 动态规划,数组 | — |
+| jump-game | 跳跃游戏 | [Hot100](../hot100/jump-game.cpp) | 数组,贪心 | — |
+| jump-game-ii | 跳跃游戏II | [Hot100](../hot100/jump-game-ii.cpp) | 数组,贪心 | — |
+| k58 | 区间和 | [题解](../solutions/problem-k58/) | 前缀和,数组 | 简单 |
+| kth-largest-element-in-an-array | 数组中的第K个最大元素 | [Hot100](../hot100/kth-largest-element-in-an-array.cpp) | 快速选择,排序,数组 | — |
+| longest-consecutive-sequence | 最长连续序列 | [Hot100](../hot100/longest-consecutive-sequence.cpp) | 哈希表,数组 | — |
+| longest-increasing-subsequence | 最长递增子序列 | [Hot100](../hot100/longest-increasing-subsequence.cpp) | 动态规划,数组 | — |
+| maximum-product-subarray | 乘积最大子数组 | [Hot100](../hot100/maximum-product-subarray.cpp) | 动态规划,数组 | — |
+| maximum-subarray | 最大子数组和 | [Hot100](../hot100/maximum-subarray.cpp) | 动态规划,数组,贪心 | — |
+| merge-intervals | 合并区间 | [Hot100](../hot100/merge-intervals.cpp) | 排序,数组 | — |
+| minimum-path-sum | 最小路径和 | [Hot100](../hot100/minimum-path-sum.cpp) | 动态规划,数组 | — |
+| move-zeroes | 移动零 | [Hot100](../hot100/move-zeroes.cpp) | 双指针,数组 | — |
+| partition-equal-subset-sum | 分割等和子集 | [Hot100](../hot100/partition-equal-subset-sum.cpp) | 动态规划,数组 | — |
+| partition-labels | 划分字母区间 | [Hot100](../hot100/partition-labels.cpp) | 字符串,数组,贪心 | — |
+| product-of-array-except-self | 除了自身以外数组的乘积 | [Hot100](../hot100/product-of-array-except-self.cpp) | 前缀和,数组 | — |
+| rotate-array | 轮转数组 | [Hot100](../hot100/rotate-array.cpp) | 数组,模拟 | — |
+| rotate-image | 旋转图像 | [Hot100](../hot100/rotate-image.cpp) | 数组,模拟 | — |
+| search-a-2d-matrix | 搜索二维矩阵 | [Hot100](../hot100/search-a-2d-matrix.cpp) | 二分查找,数组 | — |
+| search-a-2d-matrix-ii | 搜索二维矩阵II | [Hot100](../hot100/search-a-2d-matrix-ii.cpp) | 双指针,数组 | — |
+| search-in-rotated-sorted-array | 搜索旋转排序数组 | [Hot100](../hot100/search-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |
+| set-matrix-zeroes | 矩阵置零 | [Hot100](../hot100/set-matrix-zeroes.cpp) | 数组,模拟 | — |
+| single-number | 只出现一次的数字 | [Hot100](../hot100/single-number.cpp) | 位运算,数组 | — |
+| sliding-window-maximum | 滑动窗口最大值 | [Hot100](../hot100/sliding-window-maximum.cpp) | 单调队列,数组,队列 | — |
+| sort-colors | 颜色分类 | [Hot100](../hot100/sort-colors.cpp) | 双指针,数组 | — |
+| trapping-rain-water | 接雨水 | [Hot100](../hot100/trapping-rain-water.cpp) | 双指针,数组 | — |
+| unique-paths | 不同路径 | [Hot100](../hot100/unique-paths.cpp) | 动态规划,数组 | — |
+| word-search | 单词搜索 | [Hot100](../hot100/word-search.cpp) | DFS,回溯,数组 | — |
