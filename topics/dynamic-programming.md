@@ -11,9 +11,18 @@
 | 121 | 买卖股票的最佳时机 | [题解](../solutions/problem-121/) / [Hot100](../hot100/best-time-to-buy-and-sell-stock.cpp) | 动态规划,数组,贪心 | 简单 |
 | 139 | 单词拆分 | [Hot100](../hot100/word-break.cpp) | 动态规划,哈希表,字符串 | — |
 | 152 | 乘积最大子数组 | [Hot100](../hot100/maximum-product-subarray.cpp) | 动态规划,数组 | — |
-| 198 | 打家劫舍 | [Hot100](../hot100/house-robber.cpp) | 动态规划,数组 | — |
+| 198 | 打家劫舍 | [题解](../solutions/problem-198/) / [Hot100](../hot100/house-robber.cpp) | 动态规划,数组 | 中等 |
+| 213 | 打家劫舍 II | [题解](../solutions/problem-213/) | 动态规划 | 中等 |
 | 279 | 完全平方数 | [Hot100](../hot100/perfect-squares.cpp) | 动态规划 | — |
 | 300 | 最长递增子序列 | [Hot100](../hot100/longest-increasing-subsequence.cpp) | 动态规划,数组 | — |
 | 322 | 零钱兑换 | [Hot100](../hot100/coin-change.cpp) | 动态规划 | — |
+| 377 | 组合总和 Ⅳ | [题解](../solutions/problem-377/) | 动态规划 | 中等 |
 | 416 | 分割等和子集 | [Hot100](../hot100/partition-equal-subset-sum.cpp) | 动态规划,数组 | — |
+| 740 | 删除并获得点数 | [题解](../solutions/problem-740/) | 动态规划 | 中等 |
+| 746 | 使用最小花费爬楼梯 | [题解](../solutions/problem-746/) | 动态规划 | 简单 |
 | 1143 | 最长公共子序列 | [Hot100](../hot100/longest-common-subsequence.cpp) | 动态规划,字符串 | — |
+| 1749 | 任意子数组和的绝对值的最大值 | [题解](../solutions/problem-1749/) | 动态规划,数组 | 中等 |
+| 2266 | 统计打字方案数 | [题解](../solutions/problem-2266/) | 动态规划 | 中等 |
+| 2320 | 统计放置房子的方式数 | [题解](../solutions/problem-2320/) | 动态规划 | 中等 |
+| 2466 | 统计构造好字符串的方案数 | [题解](../solutions/problem-2466/) | 动态规划 | 中等 |
+| 2606 | 找到最大开销的子字符串 | [题解](../solutions/problem-2606/) | 动态规划,数组 | 中等 |

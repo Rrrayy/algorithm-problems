@@ -39,7 +39,7 @@
 | 152 | 乘积最大子数组 | [Hot100](../hot100/maximum-product-subarray.cpp) | 动态规划,数组 | — |
 | 153 | 寻找旋转排序数组中的最小值 | [Hot100](../hot100/find-minimum-in-rotated-sorted-array.cpp) | 二分查找,数组 | — |
 | 189 | 轮转数组 | [Hot100](../hot100/rotate-array.cpp) | 数组,模拟 | — |
-| 198 | 打家劫舍 | [Hot100](../hot100/house-robber.cpp) | 动态规划,数组 | — |
+| 198 | 打家劫舍 | [题解](../solutions/problem-198/) / [Hot100](../hot100/house-robber.cpp) | 动态规划,数组 | 中等 |
 | 209 | 长度最小的子数组 | [题解](../solutions/problem-209/) | 数组,滑动窗口 | 中等 |
 | 215 | 数组中的第K个最大元素 | [Hot100](../hot100/kth-largest-element-in-an-array.cpp) | 快速选择,排序,数组 | — |
 | 238 | 除了自身以外数组的乘积 | [Hot100](../hot100/product-of-array-except-self.cpp) | 前缀和,数组 | — |
@@ -74,6 +74,7 @@
 | 1524 | 和为奇数的子数组数目 | [题解](../solutions/problem-1524/) | 前缀和,数组 | 中等 |
 | 1658 | 将 x 减到 0 的最小操作数 | [题解](../solutions/problem-1658/) | 数组,滑动窗口 | 中等 |
 | 1679 | K 和数对的最大数目 | [题解](../solutions/problem-1679/) | 哈希表,数组 | 中等 |
+| 1749 | 任意子数组和的绝对值的最大值 | [题解](../solutions/problem-1749/) | 动态规划,数组 | 中等 |
 | 1870 | 准时到达的列车最小时速 | [题解](../solutions/problem-1870/) | 二分查找,数组 | 中等 |
 | 2016 | 增量元素之间的最大差值 | [题解](../solutions/problem-2016/) | 数组,贪心 | 简单 |
 | 2090 | 半径为 k 的子数组平均值 | [题解](../solutions/problem-2090/) | 数组,滑动窗口 | 中等 |
@@ -86,6 +87,7 @@
 | 2529 | 正整数和负整数的最大计数 | [题解](../solutions/problem-2529/) | 二分查找,数组 | 简单 |
 | 2559 | 统计范围内的元音字符串数 | [题解](../solutions/problem-2559) | 前缀和,字符串,数组 | 中等 |
 | 2594 | 修车的最少时间 | [题解](../solutions/problem-2594/) | 二分查找,数组 | 中等 |
+| 2606 | 找到最大开销的子字符串 | [题解](../solutions/problem-2606/) | 动态规划,数组 | 中等 |
 | 2815 | 数组中的最大数对和 | [题解](../solutions/problem-2815/) | 哈希表,数组 | 简单 |
 | 2874 | 有序三元组中的最大值 II | [题解](../solutions/problem-2874/) | 前缀和,数组 | 中等 |
 | 3427 | 变长子数组求和 | [题解](../solutions/problem-3427/) | 前缀和,数组 | 简单 |
