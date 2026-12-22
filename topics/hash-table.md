@@ -18,6 +18,7 @@
 | 383 | 赎金信 | [题解](../solutions/problem-383/) | 哈希表,字符串 | 简单 |
 | 454 | 四数相加II | [题解](../solutions/problem-454/) | 哈希表 | 中等 |
 | 491 | 非递减子序列 | [题解](../solutions/problem-491) | 哈希表,回溯,数组 | 中等 |
+| 496 | 下一个更大元素 I | [题解](../solutions/problem-496/) | 单调栈,哈希表,栈 | 简单 |
 | 525 | 连续数组 | [题解](../solutions/problem-525/) | 前缀和,哈希表 | 中等 |
 | 560 | 和为K的子数组 | [Hot100](../hot100/subarray-sum-equals-k.cpp) | 前缀和,哈希表 | — |
 | 567 | 字符串的排列 | [题解](../solutions/problem-567/) | 哈希表,字符串,滑动窗口 | 中等 |

@@ -11,6 +11,8 @@
 | 230 | 二叉搜索树中第K小的元素 | [Hot100](../hot100/kth-smallest-element-in-a-bst.cpp) | 二叉树,栈 | — |
 | 232 | 用栈模拟队列 | [题解](../solutions/problem-232) | 栈,模拟 | 中等 |
 | 394 | 字符串解码 | [Hot100](../hot100/decode-string.cpp) | 字符串,栈,模拟 | — |
+| 496 | 下一个更大元素 I | [题解](../solutions/problem-496/) | 单调栈,哈希表,栈 | 简单 |
+| 503 | 下一个更大元素 II | [题解](../solutions/problem-503/) | 单调栈,数组,栈 | 中等 |
 | 739 | 每日温度 | [Hot100](../hot100/daily-temperatures.cpp) | 单调栈,数组,栈 | — |
 | 1003 | 检查替换后的词是否有效 | [题解](../solutions/problem-1003/) | 字符串,栈,模拟 | 中等 |
 | 1047 | 删除字符串中的所有相邻重复项 | [题解](../solutions/problem-1047/) | 字符串,栈 | 简单 |

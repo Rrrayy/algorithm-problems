@@ -18,8 +18,10 @@
 | 344 | 反转字符串 | [题解](../solutions/problem-344/) | 双指针,字符串 | 简单 |
 | 383 | 赎金信 | [题解](../solutions/problem-383/) | 哈希表,字符串 | 简单 |
 | 394 | 字符串解码 | [Hot100](../hot100/decode-string.cpp) | 字符串,栈,模拟 | — |
+| 405 | 数字转换为十六进制数 | [题解](../solutions/problem-405/) | 位运算,字符串 | 简单 |
 | 438 | 找到字符串中所有字母异位词 | [Hot100](../hot100/find-all-anagrams-in-a-string.cpp) | 字符串,滑动窗口 | — |
 | 459 | 重复的子字符串 | [题解](../solutions/problem-459/) | KMP,字符串 | 简单 |
+| 468 | 验证IP地址 | [题解](../solutions/problem-468/) | 字符串,模拟 | 中等 |
 | 541 | 反转字符串II | [题解](../solutions/problem-541/) | 字符串 | 简单 |
 | 556 | 下一个更大元素 III | [题解](../solutions/problem-556/) | 字符串,模拟 | 中等 |
 | 567 | 字符串的排列 | [题解](../solutions/problem-567/) | 哈希表,字符串,滑动窗口 | 中等 |

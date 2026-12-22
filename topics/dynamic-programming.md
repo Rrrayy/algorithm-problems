@@ -20,7 +20,9 @@
 | 416 | 分割等和子集 | [Hot100](../hot100/partition-equal-subset-sum.cpp) | 动态规划,数组 | — |
 | 740 | 删除并获得点数 | [题解](../solutions/problem-740/) | 动态规划 | 中等 |
 | 746 | 使用最小花费爬楼梯 | [题解](../solutions/problem-746/) | 动态规划 | 简单 |
+| 918 | 环形子数组的最大和 | [题解](../solutions/problem-918/) | 动态规划,数组 | 中等 |
 | 1143 | 最长公共子序列 | [Hot100](../hot100/longest-common-subsequence.cpp) | 动态规划,字符串 | — |
+| 1477 | 找两个和为目标值且不重叠的子数组 | [题解](../solutions/problem-1477/) | 动态规划,数组,滑动窗口 | 中等 |
 | 1749 | 任意子数组和的绝对值的最大值 | [题解](../solutions/problem-1749/) | 动态规划,数组 | 中等 |
 | 2266 | 统计打字方案数 | [题解](../solutions/problem-2266/) | 动态规划 | 中等 |
 | 2320 | 统计放置房子的方式数 | [题解](../solutions/problem-2320/) | 动态规划 | 中等 |
