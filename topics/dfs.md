@@ -11,9 +11,11 @@
 | 112 | 路径总和 | [题解](../solutions/problem-112/) | DFS,二叉树,回溯 | 简单 |
 | 113 | 路径总和II | [题解](../solutions/problem-113/) | DFS,二叉树,回溯 | 中等 |
 | 114 | 二叉树展开为链表 | [Hot100](../hot100/flatten-binary-tree-to-linked-list.cpp) | DFS,二叉树,递归 | — |
+| 120 | 三角形最小路径和 | [题解](../solutions/problem-120/) | DFS,动态规划,数组,递归 | 中等 |
 | 200 | 岛屿数量 | [Hot100](../hot100/number-of-islands.cpp) | DFS,图 | — |
 | 236 | 二叉树的最近公共祖先 | [Hot100](../hot100/lowest-common-ancestor-of-a-binary-tree.cpp) | DFS,二叉树,递归 | — |
 | 404 | 左叶子之和 | [题解](../solutions/problem-404/) | DFS,二叉树,递归 | 简单 |
 | 543 | 二叉树的直径 | [Hot100](../hot100/diameter-of-binary-tree.cpp) | DFS,二叉树,递归 | — |
 | 695 | 岛屿的最大面积 | [题解](../solutions/problem-695/) | DFS,图,数组 | 中等 |
+| 931 | 下降路径最小和 | [题解](../solutions/problem-931/) | DFS,动态规划,数组,递归 | 中等 |
 | 2476 | 二叉搜索树最近节点查询 | [题解](../solutions/problem-2476/) | DFS,二分查找,二叉树 | 中等 |

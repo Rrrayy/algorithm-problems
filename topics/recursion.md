@@ -10,7 +10,9 @@
 | 108 | 将有序数组转换为二叉搜索树 | [Hot100](../hot100/convert-sorted-array-to-binary-search-tree.cpp) | 二分查找,二叉树,递归 | — |
 | 110 | 平衡二叉树 | [题解](../solutions/problem-110/) | DFS,二叉树,递归 | 简单 |
 | 114 | 二叉树展开为链表 | [Hot100](../hot100/flatten-binary-tree-to-linked-list.cpp) | DFS,二叉树,递归 | — |
+| 120 | 三角形最小路径和 | [题解](../solutions/problem-120/) | DFS,动态规划,数组,递归 | 中等 |
 | 148 | 排序链表 | [题解](../solutions/problem-148/) / [Hot100](../hot100/sort-list.cpp) | 双指针,排序,递归,链表 | 中等 |
 | 236 | 二叉树的最近公共祖先 | [Hot100](../hot100/lowest-common-ancestor-of-a-binary-tree.cpp) | DFS,二叉树,递归 | — |
 | 404 | 左叶子之和 | [题解](../solutions/problem-404/) | DFS,二叉树,递归 | 简单 |
 | 543 | 二叉树的直径 | [Hot100](../hot100/diameter-of-binary-tree.cpp) | DFS,二叉树,递归 | — |
+| 931 | 下降路径最小和 | [题解](../solutions/problem-931/) | DFS,动态规划,数组,递归 | 中等 |

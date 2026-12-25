@@ -25,7 +25,8 @@
 | 55 | 跳跃游戏 | [Hot100](../hot100/jump-game.cpp) | 数组,贪心 | — |
 | 56 | 合并区间 | [Hot100](../hot100/merge-intervals.cpp) | 排序,数组 | — |
 | 59 | 螺旋矩阵II | [题解](../solutions/problem-59) / [Hot100](../hot100/spiral-matrix.cpp) | 数组,模拟 | 中等 |
-| 62 | 不同路径 | [Hot100](../hot100/unique-paths.cpp) | 动态规划,数组 | — |
+| 62 | 不同路径 | [题解](../solutions/problem-62/) / [Hot100](../hot100/unique-paths.cpp) | 动态规划,数组 | 中等 |
+| 63 | 不同路径 II | [题解](../solutions/problem-63/) | 动态规划,数组 | 中等 |
 | 64 | 最小路径和 | [Hot100](../hot100/minimum-path-sum.cpp) | 动态规划,数组 | — |
 | 73 | 矩阵置零 | [Hot100](../hot100/set-matrix-zeroes.cpp) | 数组,模拟 | — |
 | 74 | 搜索二维矩阵 | [Hot100](../hot100/search-a-2d-matrix.cpp) | 二分查找,数组 | — |
@@ -33,6 +34,7 @@
 | 78 | 子集 | [题解](../solutions/problem-78) / [Hot100](../hot100/subsets.cpp) | 回溯,数组 | 中等 |
 | 79 | 单词搜索 | [Hot100](../hot100/word-search.cpp) | DFS,回溯,数组 | — |
 | 90 | 子集II | [题解](../solutions/problem-90) | 回溯,排序,数组 | 中等 |
+| 120 | 三角形最小路径和 | [题解](../solutions/problem-120/) | DFS,动态规划,数组,递归 | 中等 |
 | 121 | 买卖股票的最佳时机 | [题解](../solutions/problem-121/) / [Hot100](../hot100/best-time-to-buy-and-sell-stock.cpp) | 动态规划,数组,贪心 | 简单 |
 | 128 | 最长连续序列 | [Hot100](../hot100/longest-consecutive-sequence.cpp) | 哈希表,数组 | — |
 | 136 | 只出现一次的数字 | [Hot100](../hot100/single-number.cpp) | 位运算,数组 | — |
@@ -60,6 +62,7 @@
 | 763 | 划分字母区间 | [Hot100](../hot100/partition-labels.cpp) | 字符串,数组,贪心 | — |
 | 875 | 爱吃香蕉的珂珂 | [题解](../solutions/problem-875/) | 二分查找,数组 | 中等 |
 | 918 | 环形子数组的最大和 | [题解](../solutions/problem-918/) | 动态规划,数组 | 中等 |
+| 931 | 下降路径最小和 | [题解](../solutions/problem-931/) | DFS,动态规划,数组,递归 | 中等 |
 | 977 | 有序数组的平方 | [题解](../solutions/problem-977/) | 双指针,数组 | 简单 |
 | 1004 | 最大连续1的个数 III | [题解](../solutions/problem-1004/) | 数组,滑动窗口 | 中等 |
 | 1010 | 总持续时间可被 60 整除的歌曲 | [题解](../solutions/problem-1010/) | 哈希表,数组 | 中等 |
@@ -75,6 +78,7 @@
 | 1493 | 删掉一个元素以后全为 1 的最长子数组 | [题解](../solutions/problem-1493/) | 数组,滑动窗口 | 中等 |
 | 1512 | 好数对的数目 | [题解](../solutions/problem-1512/) | 哈希表,数组 | 简单 |
 | 1524 | 和为奇数的子数组数目 | [题解](../solutions/problem-1524/) | 前缀和,数组 | 中等 |
+| 1594 | 矩阵的最大非负积 | [题解](../solutions/problem-1594/) | 动态规划,数组 | 困难 |
 | 1658 | 将 x 减到 0 的最小操作数 | [题解](../solutions/problem-1658/) | 数组,滑动窗口 | 中等 |
 | 1679 | K 和数对的最大数目 | [题解](../solutions/problem-1679/) | 哈希表,数组 | 中等 |
 | 1749 | 任意子数组和的绝对值的最大值 | [题解](../solutions/problem-1749/) | 动态规划,数组 | 中等 |
