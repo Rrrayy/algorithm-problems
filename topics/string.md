@@ -8,6 +8,7 @@
 | 20 | 有效的括号 | [题解](../solutions/problem-20/) / [Hot100](../hot100/valid-parentheses.cpp) | 字符串,栈 | 简单 |
 | 22 | 括号生成 | [Hot100](../hot100/generate-parentheses.cpp) | 回溯,字符串 | — |
 | 49 | 字母异位词分组 | [题解](../solutions/problem-49/) / [Hot100](../hot100/group-anagrams.cpp) | 哈希表,字符串,排序 | 中等 |
+| 58 | 最后一个单词的长度 | [题解](../solutions/problem-58/) | 字符串 | 简单 |
 | 72 | 编辑距离 | [Hot100](../hot100/edit-distance.cpp) | 动态规划,字符串 | — |
 | 76 | 最小覆盖子串 | [Hot100](../hot100/minimum-window-substring.cpp) | 哈希表,字符串,滑动窗口 | — |
 | 131 | 分割字符串 | [题解](../solutions/problem-131/) / [Hot100](../hot100/palindrome-partitioning.cpp) | 回溯,字符串 | 中等 |

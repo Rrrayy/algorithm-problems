@@ -6,6 +6,7 @@
 | 31 | 下一个排列 | [题解](../solutions/problem-31/) | 数组,模拟 | 中等 |
 | 48 | 旋转图像 | [Hot100](../hot100/rotate-image.cpp) | 数组,模拟 | — |
 | 59 | 螺旋矩阵II | [题解](../solutions/problem-59) / [Hot100](../hot100/spiral-matrix.cpp) | 数组,模拟 | 中等 |
+| 66 | 加一 | [题解](../solutions/problem-66/) | 数组,模拟 | 简单 |
 | 73 | 矩阵置零 | [Hot100](../hot100/set-matrix-zeroes.cpp) | 数组,模拟 | — |
 | 150 | 逆波兰表达式求值 | [题解](../solutions/problem-150/) | 栈,模拟 | 中等 |
 | 189 | 轮转数组 | [Hot100](../hot100/rotate-array.cpp) | 数组,模拟 | — |

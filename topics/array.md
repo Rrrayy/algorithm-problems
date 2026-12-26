@@ -28,6 +28,7 @@
 | 62 | 不同路径 | [题解](../solutions/problem-62/) / [Hot100](../hot100/unique-paths.cpp) | 动态规划,数组 | 中等 |
 | 63 | 不同路径 II | [题解](../solutions/problem-63/) | 动态规划,数组 | 中等 |
 | 64 | 最小路径和 | [Hot100](../hot100/minimum-path-sum.cpp) | 动态规划,数组 | — |
+| 66 | 加一 | [题解](../solutions/problem-66/) | 数组,模拟 | 简单 |
 | 73 | 矩阵置零 | [Hot100](../hot100/set-matrix-zeroes.cpp) | 数组,模拟 | — |
 | 74 | 搜索二维矩阵 | [Hot100](../hot100/search-a-2d-matrix.cpp) | 二分查找,数组 | — |
 | 75 | 颜色分类 | [Hot100](../hot100/sort-colors.cpp) | 双指针,数组 | — |
